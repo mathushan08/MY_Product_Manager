@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Product Manager
 
-## Getting Started
+A simple, fast web application for tracking and managing a product inventory. Built entirely on the frontend with data persisting to the browser. 
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Product Management:** Add, edit, and delete products from a central dashboard.
+- **Filtering & Search:** Real-time search by name, and quick filters by category.
+- **Views:** Toggle between a grid layout for visual browsing and a list view for dense data.
+- **Data Persistence:** Uses `localStorage` so your data doesn't wipe on refresh.
+- **Dark Mode:** Easily toggle light and dark themes.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌟 Bonus Features Implemented
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+I have successfully completed all the optional bonus features requested for this assignment:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Form Validation:** Robust client-side validation using **Zod** & **React Hook Form**. Validates names, prevents negative prices/stock, tracks text lengths, and verifies URLs instantly.
+- **Search & Filter:** Real-time search across product names and dynamic category filtering directly in the header.
+- **Toast Notifications:** Clean and smooth popup feedback messages powered by **Sonner**. Whenever a product is added, updated, or deleted, a toast slides in to confirm the action.
+- **Dark Mode:** A fully native dark mode toggle using **next-themes** and custom CSS variables, elegantly swapping between a bright, clean layout to a deep, modern dashboard aesthetic.
 
-## Learn More
+## Setup
 
-To learn more about Next.js, take a look at the following resources:
+You need Node.js installed to run this project.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Install the dependencies:
+   ```sh
+   npm install
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. Start the development server:
+   ```sh
+   npm run dev
+   ```
 
-## Deploy on Vercel
+3. Open your browser and navigate to `http://localhost:3000`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Tech Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Next.js (React)
+- Tailwind CSS (v4)
+- React Hook Form + Zod (Validation)
+- Base UI / Radix UI 
+- Lucide React (Icons)
